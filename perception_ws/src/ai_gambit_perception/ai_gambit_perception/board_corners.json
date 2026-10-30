@@ -1,0 +1,44 @@
+{
+  "snapshot": "board_corners_snapshot.png",
+  "image_size": [
+    1280,
+    720
+  ],
+  "undistorted_with": "/home/satya/Ai-Gambit/so101_simulation/real_setup.json",
+  "clicked": [
+    [
+      458.0,
+      551.0
+    ],
+    [
+      791.0,
+      538.0
+    ],
+    [
+      776.0,
+      202.0
+    ],
+    [
+      442.0,
+      214.0
+    ]
+  ],
+  "corners": {
+    "top_left": [
+      442.0,
+      214.0
+    ],
+    "top_right": [
+      776.0,
+      202.0
+    ],
+    "bottom_right": [
+      791.0,
+      538.0
+    ],
+    "bottom_left": [
+      458.0,
+      551.0
+    ]
+  }
+}

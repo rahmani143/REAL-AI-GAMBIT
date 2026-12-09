@@ -32,6 +32,9 @@ def build_scene():
                   pos=f"{SQUARE_X} {SQUARE_Y} .001",rgba="1 1 1 1")
     ET.SubElement(world,"camera",name="topdown",pos=f"{ROW_X} 0 .65",quat="1 0 0 0",fovy="45")
     ET.SubElement(world,"camera",name="overview",pos=".6 -.5 .45",xyaxes=".781 .625 0 -.349 .436 .830")
+    gripper = world.find(".//body[@name='gripper']")
+    ET.SubElement(gripper, "camera", name="wrist", pos=".025 0 -.045",
+                  xyaxes="0 1 0 -1 0 0", fovy="70")
     bw,bd,bh = json.loads((HERE/"block_dims.json").read_text())["size"]
     colours = (".9 .15 .15 1",".15 .75 .25 1",".2 .35 .9 1",".95 .8 .1 1")
     for i in range(N_BLOCKS):
